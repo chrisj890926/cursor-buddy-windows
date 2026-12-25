@@ -8,6 +8,10 @@
 
 [**下載 Mac 版**](https://jesuschris.pages.dev/cursor-buddy/) ・ [**下載 Windows 測試版**](https://github.com/chrisj890926/cursor-buddy/releases) ・ [在瀏覽器試玩](https://jesuschris.pages.dev/cursor-buddy/)
 
+<img src="docs/images/mochi-illustration.gif" width="480" alt="動畫示意：Mochi 貓咪跟著游標跑，按左鍵冒愛心，按右鍵冒藍色圓圈和星星，拖曳留下星星軌跡，最後 Mochi 自己變成游標">
+
+<sub>動畫示意，Mochi 和特效畫得比實際大。</sub>
+
 <img src="docs/images/demo.gif" width="800" alt="Mochi 貓咪跟著游標跑：點擊冒愛心、按右鍵冒圓圈和星星、拖曳留下星星軌跡">
 
 <sub>畫面錄自官網的試玩區。</sub>

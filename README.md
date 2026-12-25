@@ -8,6 +8,10 @@ English ・ [繁體中文](README.zh-TW.md)
 
 [**Download for Mac**](https://jesuschris.pages.dev/en/cursor-buddy/) ・ [**Download for Windows (beta)**](https://github.com/chrisj890926/cursor-buddy/releases) ・ [Try it in your browser](https://jesuschris.pages.dev/en/cursor-buddy/)
 
+<img src="docs/images/mochi-illustration.gif" width="480" alt="Animated illustration: Mochi the cat follows the pointer. A click makes hearts, a right-click makes a blue ring and stars, and dragging leaves a sparkle trail. Then Mochi becomes the pointer itself.">
+
+<sub>Animated illustration. Mochi and the effects are drawn larger than in the app.</sub>
+
 <img src="docs/images/demo.gif" width="800" alt="Mochi the cat follows the pointer: a click makes hearts, a right-click makes a ring and stars, and dragging leaves a sparkle trail">
 
 <sub>Recorded in the try-it area on the website.</sub>
