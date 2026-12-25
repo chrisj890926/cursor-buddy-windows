@@ -22,20 +22,20 @@
 
 - **跟著游標跑**：角色跟在游標旁邊，也可以直接變成游標。
 - **點擊有反應**：左鍵冒愛心、右鍵冒星星、拖曳留下星星軌跡。
-- **15 隻原創角色**：每隻都有一般版和游標版。
+- **21 隻原創角色**：每隻都有一般版和游標版。
 - **放自己的圖片**：加入去背的 PNG，就會出現在選單裡。
 - **大小可調**：50% 到 200%。
 - **中文和英文介面**：跟著電腦的語言，也可以自己選。
 - **不收集資料**：不讀取你的檔案，唯一的連線是檢查有沒有新版本。
 
-<img src="docs/images/characters.png" width="800" alt="15 隻內建角色，以及游標版的 Mochi">
+<img src="docs/images/characters.png" width="800" alt="21 隻內建角色，以及游標版的 Mochi、鉗鉗蟹和小灰象">
 
 <details>
-<summary>看 Mac 和 Windows 的選單</summary>
+<summary>看「角色」選單</summary>
 
-<img src="docs/images/menus-zh.png" width="800" alt="Cursor Buddy 在 Mac 和 Windows 上的選單與角色清單">
+<img src="docs/images/menus-zh.png" width="800" alt="Mac 上的「角色」選單，旁邊是箭頭版的子選單">
 
-Mac 選單是 1.0.5 完成前拍的，1.0.5 另外多了「這版更新了什麼」。
+這是 Mac 的畫面。Windows 的箭頭版也收在「角色」的最上面。
 
 </details>
 
@@ -74,7 +74,7 @@ App 每次啟動會檢查新版本，有新版就會告訴你。先結束 Cursor
 - Mac：`~/Library/Application Support/CursorBuddy`
 - Windows：`%APPDATA%\CursorBuddy`
 
-兩個系統都實際從 1.0.4 升級到 1.0.5，並逐一比對過每個檔案。
+兩個系統都實際從 1.0.5 升級到 1.0.6，並逐一比對過每個檔案。
 
 ## 已知限制
 
@@ -91,10 +91,10 @@ App 每次啟動會檢查新版本，有新版就會告訴你。先結束 Cursor
 
 ```
 # Mac
-shasum -a 256 CursorBuddy-1.0.5.dmg
+shasum -a 256 CursorBuddy-1.0.6.dmg
 
 # Windows
-certutil -hashfile CursorBuddy-Windows-x64-1.0.5.zip SHA256
+certutil -hashfile CursorBuddy-Windows-x64-1.0.6.zip SHA256
 ```
 
 ## 關於這個專案

@@ -22,20 +22,20 @@ English ・ [繁體中文](README.zh-TW.md)
 
 - **Follows your pointer.** The character trots along beside it, or becomes the pointer itself.
 - **Reacts to your mouse.** Click for hearts, right-click for stars, drag for a sparkle trail.
-- **15 original characters.** Each comes in a companion style and a pointer style.
+- **21 original characters.** Each comes in a companion style and a pointer style.
 - **Takes your own pictures.** Add a transparent PNG and it appears in the menu.
 - **Fits your screen.** Scale from 50% to 200%.
 - **Speaks English and Traditional Chinese.** It follows your system language, or you can choose.
 - **Keeps to itself.** It doesn't read your files or collect data. Its only network request checks for a new version.
 
-<img src="docs/images/characters.png" width="800" alt="The 15 built-in characters, plus Mochi in pointer style">
+<img src="docs/images/characters.png" width="800" alt="The 21 built-in characters, plus Mochi, Clicky Crab and Pebble Elephant in pointer style">
 
 <details>
-<summary>See the menus on Mac and Windows</summary>
+<summary>See the Characters menu</summary>
 
-<img src="docs/images/menus-en.png" width="800" alt="The Cursor Buddy menu on Mac and Windows, with the list of characters">
+<img src="docs/images/menus-en.png" width="800" alt="The Characters menu on a Mac, next to the submenu with the pointer versions">
 
-The Mac menu was captured just before 1.0.5, which also adds "What's new in this version".
+Shown on a Mac. On Windows, the pointer versions are also at the top of **Characters**.
 
 </details>
 
@@ -74,7 +74,7 @@ The app checks for a new version when it starts and tells you if there is one. Q
 - Mac: `~/Library/Application Support/CursorBuddy`
 - Windows: `%APPDATA%\CursorBuddy`
 
-This was tested by upgrading from 1.0.4 to 1.0.5 on both systems and comparing every file.
+This was tested by upgrading from 1.0.5 to 1.0.6 on both systems and comparing every file.
 
 ## Known limits
 
@@ -91,10 +91,10 @@ Each release includes `SHA256SUMS.txt`. Run one of these and compare the result:
 
 ```
 # Mac
-shasum -a 256 CursorBuddy-1.0.5.dmg
+shasum -a 256 CursorBuddy-1.0.6.dmg
 
 # Windows
-certutil -hashfile CursorBuddy-Windows-x64-1.0.5.zip SHA256
+certutil -hashfile CursorBuddy-Windows-x64-1.0.6.zip SHA256
 ```
 
 ## About this project
